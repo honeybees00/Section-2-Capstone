@@ -7,11 +7,11 @@ const input = prompt();
 //  ENV VARIABLES
 const apiAccount = process.env.API_ClOUDFARE_Account_id;
 const apiToken = process.env.API_CLOUDFARE_TOKEN;
-const apiModel = process.env.API_CLOUDFLARE_API_MODEL;
+const apiModel = process.env.API_ClOUDFARE_API_Model;
 
-console.log("API Account:", apiAccount);
-console.log("API Model:", apiModel);
-console.log("API Token:", apiToken);
+console.log(apiAccount);
+console.log(apiModel);
+console.log(apiToken);
 
 // MESSAGE
 let messages = [
@@ -29,7 +29,7 @@ console.log("Current messages array:", messages);
 
   let info = "";
 
-  while (info.toLowerCase() !== "exit") {
+  while (info.toLowerCase()!== "exit") {
     info = input("Ask me anything about Codex Academy: ");
 
     if (info.toLowerCase() === "exit") break;
@@ -50,9 +50,9 @@ console.log("Current messages array:", messages);
 
     try {
       const result = await run(apiModel, messages);
-      console.log("result.result.response");
+      console.log(result.result.response);
     } catch (error) {
-      console.error("API Error:", error);
+      console
     }
 
     console.log("\n---\n"); // separator
