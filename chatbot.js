@@ -12,7 +12,6 @@ const apiModel = process.env.API_ClOUDFARE_API_Model;
 console.log(apiAccount);
 console.log(apiModel);
 console.log(apiToken);
-
 // MESSAGE
 let messages = [
   {
