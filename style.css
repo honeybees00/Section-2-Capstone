@@ -1,30 +1,30 @@
-body{
-  text-align:center;
+body {
+  text-align: center;
 }
 /* Capstone class assignment */
 #homeCard {
-  background-color: #1e1e1e;        /* dark card background */
-  border: 2px solid lch(72.17% 40.05 227.71);        /* Netflix border */
-  border-radius: 5px;                /* rounded corners */
+  background-color: #1e1e1e; /* dark card background */
+  border: 2px solid lch(72.17% 40.05 227.71); /* Netflix border */
+  border-radius: 5px; /* rounded corners */
   padding: 2rem;
   width: 80%;
   max-width: 500px;
   margin: 2rem auto;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.7); /* shadow for depth */
-}redo looks horrible*/
-.container-fluid{
-  display:flex;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7); /* shadow for depth */
+}
+redo looks horrible*/ .container-fluid {
+  display: flex;
   flex-direction: row;
 }
-#logo{
- /* opacity:0.5;I want the logo to be the entire background img*/
- height:300px;
- background-image:url(codex-logo.png);
- background-size:cover;
- background-position:center;
- background-repeat: no-repeat;
- position: relative;
+#logo {
+  /* opacity:0.5;I want the logo to be the entire background img*/
+  height: 300px;
+  background-image: url(codex-logo.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
 }
-#input{
+#input {
   max-width: 400px;
 }
