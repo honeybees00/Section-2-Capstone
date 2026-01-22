@@ -6,6 +6,7 @@ section 2 capstone project
 ## Product Brief
 This project is a Node.js command-line chatbot that answers questions about Codex Academy. It uses the Cloudflare AI API to provide responses, and it is designed to **decline any questions not related to Codex Academy**. The goal is to demonstrate API usage, data transformation, and safe output in a simple chatbot interface.
 
+
 ## Links
 - Repository: [https://github.com/yourusername/codex-chatbot](https://github.com/yourusername/codex-chatbot)
 - Live site: N/A (Node CLI application)
@@ -29,3 +30,6 @@ This project is a Node.js command-line chatbot that answers questions about Code
 - **AI usage**: Chatbot only answers Codex-related questions
 - **Node.js**: Uses async/await inside an async IIFE
 - **Dependencies**: `prompt-sync` and `dotenv`
+-**Form-label to use the bootstrap class.
+info page will be linked to products
+

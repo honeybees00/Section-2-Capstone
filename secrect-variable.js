@@ -1,0 +1,6 @@
+const apiToken="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind3dGN0d2JveGR1YnZ1d2RuZ2VjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQ5MDMyMTgsImV4cCI6MjA4MDQ3OTIxOH0.XuzdDje5ddNokmPSfJ1mgwvXNzap6rhCSBZRrsOdXJw"
+const URL="https://wwtctwboxdubvuwdngec.supabase.co/rest/v1/"
+const API_ClOUDFARE_Account_id="b554bec3b83e7df8557cbc927d3fa9c9"
+const API_CLOUDFARE_TOKEN="BSEMJAO1Y3Wodqisj5EaFt11MUI-xT8JUr6-NcKw"
+const API_ClOUDFARE_API_Model="@cf/meta/llama-3-8b-instruct"
+
