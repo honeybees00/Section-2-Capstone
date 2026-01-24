@@ -9,23 +9,8 @@
     <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>contact us</title>
-</head>
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Codex Academy</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <script src="index.html">Home</script>
-</head>
-
-<body class="bg-dark text-light">
-
-    <!-- Navbar -->
+    <body class="bg-dark text-light">
+                        <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
         <div class="container-fluid">
             <a class="navbar-brand" href="index.html">Codex Academy</a>
@@ -42,40 +27,31 @@
         </div>
     </nav>
 
-    <!-- Contact Form -->
-    <main class="container my-5">
-        <h2 class="text-center mb-4">Contact / Chat with Codex AI</h2>
+<!-- Contact Form -->
+ <main class="container my-5">
+    <h2 class="text-center mb-4">Contact us</h2>
+<!-- Lead Form -->
+    <form id="dataForm" class="mx-auto mb-5" style="max-width: 500px;">
+<label for="userName" class="form-label">Name</label>
+<input type="text" id="userName" name="name" class="form-control mb-3" required>
 
-        <!-- Lead Form -->
-        <form id="dataForm" class="mx-auto mb-5" style="max-width: 500px;">
-            <label for="userName" class="form-label">Name</label>
-            <input type="text" id="userName" name="name" class="form-control mb-3" required>
+<label for="userEmail" class="form-label">Email</label>
+<input type="email" id="userEmail" name="email" class="form-control mb-3" required>
 
-            <label for="userEmail" class="form-label">Email</label>
-            <input type="email" id="userEmail" name="email" class="form-control mb-3" required>
-
-            <button type="submit" class="btn btn-primary w-100">Submit</button>
-        </form>
-        <p id="formMessage" class="text-center mb-5"></p>
-
-        <!-- Chatbot Section -->
-        <div class="chatbot-container mx-auto" style="max-width: 600px;">
-            <label for="chatInput" class="form-label">Ask a question about Codex Academy</label>
-            <input type="text" id="chatInput" class="form-control mb-2" placeholder="Type your question here">
-            <button id="chatButton" class="btn btn-secondary w-100 mb-3">Send</button>
-            <div id="chatResponse" class="bg-secondary text-light p-3 rounded" style="min-height: 100px;"></div>
+<button type="submit" class="btn btn-primary w-100">Submit</button>
+    </form>
+<p id="formMessage" class="text-center mb-5"></p>
+<!-- Chatbot Section -->
+<div class="chatbot-container mx-auto" style="max-width: 600px ">
+     <h2>Codex AI</h2>
+    <label for="chatInput" class="form-label">Ask a question about Codex Academy</label>
+<input type="text" id="chatInput" class="form-control mb-2" placeholder="Type your question here">
+    <button id="chatButton" class="btn btn-secondary w-100 mb-3">Send</button>
+     <div id="chatResponse" class="bg-secondary text-light p-3 rounded" style="min-height: 100px;"></div>
         </div>
-
-    </main>
-
-    <!-- JS -->
+<!-- JS -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js/dist/supabase.min.js"></script>
-    <script src="contact.js"></script>
-    <script src="chatbot.js"></script>
-</body>
-
-</html>
-
+   <script src="chatbot.js"></script>
         <script src="app.js"></script>
 </body>
 
