@@ -13,6 +13,13 @@ console.log(apiAccount);
 console.log(apiModel);
 console.log(apiToken);
 // MESSAGE
+document.getElementById("chatBtn").addEventListener("click", () => {
+  const input = document.getElementById("chatInput").value;
+  const response = document.getElementById("chatResponse");
+
+  response.textContent = "Ask me about Codex Academy!";
+});
+
 let messages = [
   {
     role: "system",

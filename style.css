@@ -1,24 +1,33 @@
 body {
   text-align: center;
-}
-#course-display{
-  display:grid
-  flexbox
+  background-color: hwb(0 4% 96%);
+  font-family:Times;
+  font-style: normal;
+  }
 
+
+
+
+.h1{
+  color: aliceblue;
+}
+.img{
+  display:flex;
+  flex-direction:row;
+  
+}
+
+.container div {
+  display: flex;
+  
 }
 
 
 /* Capstone class assignment */
-#homeCard {
-  background-color: #1e1e1e; /* dark card background */
-  border: 2px solid lch(72.17% 40.05 227.71); /* Netflix border */
-  border-radius: 5px; /* rounded corners */
-  padding: 2rem;
-  width: 80%;
-  max-width: 500px;
-  margin: 2rem auto;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7); /* shadow for depth */
-}
+  .codex-logo{
+    background-image: url(codex-logo.png);
+    background-position:center ;
+  }
 
 
 
@@ -29,30 +38,20 @@ body {
 /*contact.html logo fill background
 #logo {
   /* opacity:0.5;I want the logo to be the entire background img*/
-  #height:300px;
+  .height
   background-image:url(codex-logo.png)
-  background-postion:cover
+  background-postion:
   background-repeat:no-repeat
   position-relative
 
 #input {
   max-width: 400px;
 }
-.container {
-  display: flex; /* Sets the container to use a flexbox layout */
-  gap: 20px; /* Adds space between the cards */
-  flex-wrap: wrap; /* Allows cards to wrap to the next line if the container is too narrow */
-}
 
-.card {
-  flex: 1; /* Allows each card to grow and fill available space equally */
+
+ /* Allows each card to grow and fill available space equally */
   /* Add other card styling here (padding, border, etc.) */
-  padding: 15px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  
   /* Optional: Ensures all cards are at least a minimum width */
-  min-width: 150px;
-}
-
+  
 
