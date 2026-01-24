@@ -1,71 +1,42 @@
 
 // =======================
-// CHATBOT LOGIC
-// =======================
-
-const chatButton = document.getElementById("chatButton");
-const chatInput = document.getElementById("chatInput");
-const chatResponse = document.getElementById("chatResponse");
-
-chatButton.addEventListener("click", async () => {
-  const question = chatInput.value.trim();
-  if (!question) return;
-
-  chatResponse.textContent = "Ask me anything about codex Accademy";
-
-  try {
-    const res = await fetch("/api/chat", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ question })
-    });
-
-    const data = await res.json();
-    chatResponse.textContent =
-      data.answer || "Thank you for your question";
-  } catch (err) {
-    console.error(err);
-    chatResponse.textContent = "Error contacting the chatbot.";
-  }
-
-  chatInput.value = "";
-});
-
-
-// =======================
 // SUPABASE LEAD FORM
 // =======================
 
 // 1️ Connect to Supabase
-const supabaseUrl = "https://ugzptqatywysefonuqip.supabase.co";
-const supabaseKey = "sb_publishable_lRYMGNg-YE9AHtKOHSgyZQ_Mg54pPEf"; 
+const supabaseUrl = "https://wwtctwboxdubvuwdngec.supabase.co";
+const supabaseKey =
+  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind3dGN0d2JveGR1YnZ1d2RuZ2VjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQ5MDMyMTgsImV4cCI6MjA4MDQ3OTIxOH0.XuzdDje5ddNokmPSfJ1mgwvXNzap6rhCSBZRrsOdXJw";
 const supabaseClient = supabase.createClient(supabaseUrl, supabaseKey);
 
 // 2️ Grab form + message elements
 const form = document.getElementById("dataForm");
-const message = document.getElementById("formMessage");
+
 
 // 3️ Listen for form submission
 form.addEventListener("submit", async (e) => {
   e.preventDefault();
+  const statusMessage = document.getElementById("formMessage");
 
   // 4️ Get input values
   const name = document.getElementById("userName").value;
   const email = document.getElementById("userEmail").value;
+  const message=document.getElementById("message").value;
+
 
   // 5️ Insert into Supabase
   const { error } = await supabaseClient
-    .from("leads")
-    .insert([{ name, email }]);
+    .from("Leads")
+    .insert([{ name, email,message}]);
 
   //  Handle response
   if (error) {
     console.error(error);
-    message.textContent = "Oops! Something went wrong, try again.";
-    message.style.color = "red";
+    statusMessage.textContent = "Oops! Something went wrong, try again.";
+    statusMessage.style.color = "white";
   } else {
-    message.textContent = " Thanks for contacting Codex Academy!";
-    message.style.color = "green";
+    statusMessage.textContent = " Thanks for contacting Codex Academy!";
+    statusMessage.style.color = "white";
     form.reset();
   }
 });

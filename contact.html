@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
     <body class="bg-dark text-light">
                         <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
@@ -20,7 +21,7 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="services.html">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feature.html">Features</a></li>
                     <li class="nav-item"><a class="nav-link active" href="contact.html">Chat</a></li>
                 </ul>
             </div>
@@ -37,6 +38,8 @@
 
 <label for="userEmail" class="form-label">Email</label>
 <input type="email" id="userEmail" name="email" class="form-control mb-3" required>
+<label for="message">message</label>
+<textarea name="message" id="message"></textarea>
 
 <button type="submit" class="btn btn-primary w-100">Submit</button>
     </form>
@@ -44,18 +47,21 @@
 <!-- Chatbot Section -->
 <div class="chatbot-container mx-auto" style="max-width: 600px ">
      <h2>Codex AI</h2>
+     <form id="chatForm">
     <label for="chatInput" class="form-label">Ask a question about Codex Academy</label>
 <input type="text" id="chatInput" class="form-control mb-2" placeholder="Type your question here">
     <button id="chatButton" class="btn btn-secondary w-100 mb-3">Send</button>
+    </form>
 
 <div id="chatResponse" class="bg-secondary text-light p-3 rounded" style="min-height: 100px;">
 
      </div>
         </div>
 <!-- JS -->
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js/dist/supabase.min.js"></script>
-   <script src="chatbot.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+   
         <script src="app.js"></script>
+        <script src="chatbot.js"></script>
 </body>
 
 </html>
