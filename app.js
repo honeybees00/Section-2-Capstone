@@ -44,7 +44,8 @@ form.addEventListener("submit", async (e) => {
 });
 //getData from supabase
 async function getCourse(){
-const {error,data}= await supabaseClient.from("Course").select("*");
+const { error, data } = await fetch(".../rest/v1/Course?select=*");
+
 if(error){
   console.error("error fetching course",error);
   alert ("failed to get courses");
@@ -72,3 +73,5 @@ function displayCourses(data){
   
   })
 }
+
+
