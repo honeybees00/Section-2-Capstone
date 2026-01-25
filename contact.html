@@ -38,8 +38,8 @@
 
 <label for="userEmail" class="form-label">Email</label>
 <input type="email" id="userEmail" name="email" class="form-control mb-3" required>
-<label for="message">message</label>
-<textarea name="message" id="message"></textarea>
+<label for="message" class="form-label">message</label>
+<textarea name="message" id="message" class="form-control"></textarea>
 
 <button type="submit" class="btn btn-primary w-100">Submit</button>
     </form>
@@ -47,21 +47,22 @@
 <!-- Chatbot Section -->
 <div class="chatbot-container mx-auto" style="max-width: 600px ">
      <h2>Codex AI</h2>
-     <form id="chatForm">
-    <label for="chatInput" class="form-label">Ask a question about Codex Academy</label>
-<input type="text" id="chatInput" class="form-control mb-2" placeholder="Type your question here">
-    <button id="chatButton" class="btn btn-secondary w-100 mb-3">Send</button>
+     <form id="chatbotForm">
+    <label for="question" class="form-label">Ask a question about Codex Academy</label>
+<input type="text" id="chatbotInput" class="form-control mb-2" placeholder="Type your question here">
+    <button type="submit"class="btn btn-secondary w-100 mb-3">Send</button>
     </form>
+    </div>
 
-<div id="chatResponse" class="bg-secondary text-light p-3 rounded" style="min-height: 100px;">
+<div id="output" class="bg-secondary text-light p-3 rounded" style="min-height: 100px;">
+</div>
 
-     </div>
-        </div>
 <!-- JS -->
+ <script src="secrectvariable.js" type="module"></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
    
-        <script src="app.js"></script>
-        <script src="chatbot.js"></script>
+        <script src="app.js" type="module"></script>
+        <script src="chatbot.js"type="module"></script>
 </body>
 
 </html>

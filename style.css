@@ -1,5 +1,5 @@
 body {
-  text-align: center;
+  
   background-color: hwb(0 4% 96%);
   font-family:Times;
   font-style: normal;
@@ -11,16 +11,12 @@ body {
 .h1{
   color: aliceblue;
 }
-.img{
-  display:flex;
-  flex-direction:row;
-  
-}
 
-.container div {
-  display: flex;
+
+
+
   
-}
+
 
 
 
@@ -32,18 +28,11 @@ body {
 
 
 
-.container-fluid {
-  display: flex;
-  flex-direction: row;
-}
 /*contact.html logo fill background
 #logo {
   /* opacity:0.5;I want the logo to be the entire background img*/
-  .height
-  background-image:url(codex-logo.png)
-  background-postion:
-  background-repeat:no-repeat
-  position-relative
+  
+
 
 #input {
   max-width: 400px;

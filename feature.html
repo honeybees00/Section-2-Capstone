@@ -25,7 +25,7 @@
  </style>
  </head>
                         
- <body class="bg-dark text-light">
+ <body onload="getCourse()" class="bg-dark text-light">
                         
 <!-- Navbar -->
  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
@@ -50,59 +50,12 @@
  <!-- Features Section -->
 <main class="container my-5">
     <h2 class="text-center mb-4">Our Courses & Services</h2>
- <div class="row g-4 justify-content-center">
-                        
-<!-- html-->
-<div class="col-md-3">
-  <div class="card h-100 bg-secondary text-light text-center">
-        <img src="html.png" class="card-img-top" alt="html">
-    <div class="card-body">
-<p>(HyperText Markup Language)
-is the standard markup language used to create and structure web pages and their content.</p>
-      </div>  
-    </div>
-</div>
-                        
- <!-- css 2 -->
-<div class="col-md-3">
-    <div class="card h-100 bg-secondary text-light text-center">
-        <img src="css-image.webp" class="card-img-top" alt="css">
-    <div class="card-body">
-        <p class="css.css-image.webb">a cornerstone technology of the World Wide Web used to define the presentation and visual styling of documents writtenin markup languages like HTML.</p>
-     </div>
-    </div>
-</div>
-<!-- js 3 -->
-<div class="col-md-3">
-    <div class="card h-100 bg-secondary text-light text-center">
-        <img src="js-image.jpeg" class="card-img-top" alt="JavaScript">
-        <div class="card-body">
-            <p class="js-image">a versatile, high-level programming language that enables dynamic and interactive experiences on the web and beyond.</p>
-        </div>
-    </div>
-</div>
-    <!-- react 4 -->
-<div class="col-md-3">
-    <div class="card h-100 bg-secondary text-light text-center">
-    <img src="react image.jpeg" class="card-img-top" alt="react">
-    <div class="card-body">
-         <p class="react">an open-source JavaScript library for building user interfaces (UIs), especially for single-page applications</p>
-        </div>
-    </div>
-</div>
-<!---python--->
-
-<div class="col-md-3">
-     <div class="card h-100 bg-secondary text-light text-center">
-        <img src="python image.jpeg" class="card-img-top" alt="python">
-        <div class="card-body">
-            <p class="python">a popular, high-level, general-purpose programming language known for its simple, English-like syntax and emphasis on
-            code readability</p>
-        </div>
-    </div>
-</div>
+ <div  id="course-display" class="row">
+ </div>                      
 
 </main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
 </body>
 </html>
 

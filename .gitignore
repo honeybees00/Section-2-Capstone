@@ -1,6 +1,7 @@
 node_modules/
 .env
-
+secretvariables.js
+secret-variable.js
 
 
 
